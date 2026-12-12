@@ -7,19 +7,13 @@ int main()
     cin>>n;
     for(int i=0;i<n;i++)
     {
-        int k=i;
-        for(int j=1;j<=n;j++)
+        for(int j=0;j<i;j++)
         {
-            while(k>0)
-            {
-                cout<<" ";
-                k--;
-            }
-            while(k<n-i)
-            {
-                cout<<j;
-                k++;
-            }
+            cout<<" ";
+        }
+        for(int j=0;j<n-i;j++)
+        {
+            cout<<i+1;
         }
         cout<<endl;
     }
